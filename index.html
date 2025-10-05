@@ -4,10 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <!-- Navbar -->
-    <nav>
+    <nav class="navbar">
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -18,20 +19,20 @@
     </nav>
 
     <!-- Home Section -->
-    <section id="home">
+    <section id="home" class="section">
       <h1>Welcome to My Portfolio</h1>
       <p>Want to know who I am and what I do? Tag along in this porfolio.</p>
     </section>
 
     <!-- About Section -->
-    <section id="about">
+    <section id="about" class="section">
       <h2>About Me</h2>
       <p>
         Howdy! My name is Abel Nyarunda. I currently work in the iGaming
         industry and I'm passionate about Software Engineering.
       </p>
       <!-- My video -->
-      <video width="320" height="240" controls>
+      <video width="400" height="300" controls>
         <source
           src="media/myvideo.mp4/WhatsApp Video 2025-09-28 at 12.27.08_529f8e11.mp4"
           type="video/mp4"
@@ -40,16 +41,18 @@
     </section>
 
     <!-- Work Section -->
-    <section id="work">
+    <section id="work" class="section">
       <h2>My Work</h2>
       <ul>
         <li>Marine Resource Manager</li>
         <li>iGaming Content Writer</li>
+        <li>Software Engineer</li>
+        <li>Software Developer</li>
       </ul>
     </section>
 
     <!-- Resume Section -->
-    <section id="Resume">
+    <section id="Resume" class="section">
       <h2>Resume</h2>
       <table border="1">
         <tr>
@@ -76,7 +79,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="Contact">
+    <section id="Contact" class="section">
       <h2>Contact Me</h2>
       <form>
         <label for="name">Name:</label>
@@ -93,7 +96,7 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
       <p>© 2025 My Portfolio. All rights reserved.</p>
     </footer>
   </body>

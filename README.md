@@ -19,6 +19,19 @@ This is a personal portfolio website project.
 1. Open `index.html` in your web browser to view the portfolio.
 2. Media files are located in the `Media` folder and are referenced in the HTML as needed.
 
+## CSS Styling
+
+- Created a `styles.css` file to enhance the project's appearance and layout:
+- Linked the file to the HTML project.
+- Added a background image for the body.
+- Used the Roboto font from Google Fonts for a modern look.
+- Styled the navbar with goldenrod color, horizontal layout, and hover. I also made it inline.
+- Added class attributes to the HTML file.
+- Featured an animated fade-in for the sections, centered the headings with colored borders, and improved text readability.
+- Styled the lists and tables for more clarity and visual appeal.
+- Added rounded input fields to the forms and styled buttons with hover effects.
+- Used a goldenrod background and centered white text for the footer.
+
 ## License
 
 Copyright <2025> <Abel Nyarunda>
